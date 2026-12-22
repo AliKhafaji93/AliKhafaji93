@@ -31,6 +31,10 @@ PhysiQuant is a scientific research workstation under development, designed to b
 
 The core project is currently maintained in a private repository. Research features are at different stages of development and validation. PhysiQuant is a research prototype, not a validated clinical or diagnostic device.
 
+## Additional project — Download ALi
+
+[**SocialMedia-Video-Downloader**](https://github.com/AliKhafaji93/SocialMedia-Video-Downloader) — Apple Shortcuts automation for iPhone and Mac, with an original Python helper for permitted media downloads, bilingual setup guides, and offline verification tests.
+
 ## Technical areas
 
 | Domain | Languages, tools and methods |
