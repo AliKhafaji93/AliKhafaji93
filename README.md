@@ -27,6 +27,8 @@ PhysiQuant is a scientific research workstation under development, designed to b
 | Scientific AI | Research assistance and source-aware knowledge exploration |
 | Scientific software | Cross-platform interfaces, documented calculations and testing |
 
+[Explore the public PhysiQuant project portfolio and development roadmap](https://github.com/AliKhafaji93/PhysiQuant-Portfolio).
+
 The core project is currently maintained in a private repository. Research features are at different stages of development and validation. PhysiQuant is a research prototype, not a validated clinical or diagnostic device.
 
 ## Technical areas
